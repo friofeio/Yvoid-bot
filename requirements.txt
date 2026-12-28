@@ -1,5 +1,3 @@
-discord.py
-python-dotenv
-mercadopago
-asyncpg
-aiohttp
+discord.py>=2.4,<3
+aiohttp>=3.9,<4
+psycopg[binary]>=3.2,<4
